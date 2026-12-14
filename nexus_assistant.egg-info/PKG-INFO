@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: nexus-assistant
+Version: 1.0.0
+Summary: NEXUS - local, private AI personal assistant with an animated robot UI
+Requires-Python: >=3.10
+Requires-Dist: PySide6>=6.6
+Requires-Dist: psutil>=5.9
+Requires-Dist: requests>=2.31
+Requires-Dist: cryptography>=42.0
+Requires-Dist: numpy>=1.26

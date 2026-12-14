@@ -1,0 +1,5 @@
+PySide6>=6.6
+psutil>=5.9
+requests>=2.31
+cryptography>=42.0
+numpy>=1.26

@@ -1,0 +1,16 @@
+# Core (required)
+PySide6>=6.6
+psutil>=5.9
+requests>=2.31
+cryptography>=42.0
+numpy>=1.26
+opencv-python>=4.8          # face authentication (YuNet + SFace) and camera access
+# Local knowledge base (falls back to a built-in SQLite vector store if unavailable)
+chromadb>=0.5
+# Voice (optional but recommended)
+faster-whisper>=1.0         # offline speech-to-text
+sounddevice>=0.4            # microphone capture (needs libportaudio2)
+# Desktop integration (optional)
+pynput>=1.7                 # global Ctrl+Space on X11 sessions
+keyring>=24.0               # protects face template / vault device key (face unlock)
+secretstorage>=3.3
